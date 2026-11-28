@@ -534,10 +534,6 @@ export function RagDeck() {
         content: (
           <div className="hero-layout">
             <div className="hero-copy">
-              <div className="tag-row">
-                <Tag>75-minute class</Tag>
-                <Tag tone="gold">CPSC 481</Tag>
-              </div>
               <p className="big-question">
                 How can an LLM answer with information it was not trained to remember?
               </p>
