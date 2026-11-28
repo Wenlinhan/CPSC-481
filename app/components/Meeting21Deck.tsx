@@ -249,12 +249,9 @@ function ChunkingLab() {
 
   return (
     <div className="chunk-lab">
-      <div className="lab-header">
-        <div>
-          <span className="micro-label">Chunking demo</span>
-          <h3>Can one chunk answer the question?</h3>
-        </div>
-        <div className="chunk-controls">
+      <div className="chunk-controls chunk-controls-bar">
+        <span className="micro-label">Chunking strategy</span>
+        <div className="chunk-control-actions">
           <div className="segmented" aria-label="Select chunking strategy">
             {(["fixed", "structure"] as const).map((value) => (
               <button
@@ -279,7 +276,7 @@ function ChunkingLab() {
         </div>
       </div>
       <p className="query"><span>Question</span>Where is the evidence brief submitted, and what must it include?</p>
-      <div className={`chunk-output ${strategy} ${overlap ? "with-overlap" : ""}`}>
+      <div className={`chunk-output strategy-${strategy} ${overlap ? "with-overlap" : ""}`}>
         {strategy === "fixed" ? (
           <>
             <article><b>Chunk A</b><p>…Evidence Brief. Upload the completed brief through Canvas. The next assignment…</p></article>
@@ -1254,7 +1251,7 @@ export function RagDeck() {
         {slides.map((item, index) => (
           <section
             aria-label={`Slide ${index + 1} of ${total}: ${item.title}`}
-            className="slide"
+            className={index === 9 ? "slide slide-compact-title" : "slide"}
             key={`${item.eyebrow}-${item.title}`}
           >
             <div className="slide-heading">
@@ -1308,7 +1305,7 @@ export function RagDeck() {
 
       <section
         aria-label={`Slide ${current + 1} of ${total}: ${slide.title}`}
-        className="slide"
+        className={current === 9 ? "slide slide-compact-title" : "slide"}
         key={current}
       >
         <div className="slide-heading">

@@ -227,6 +227,16 @@ a:focus-visible {
   margin: 13px 0 0;
 }
 
+.slide-compact-title .slide-heading {
+  margin-bottom: clamp(12px, 1.8vh, 20px);
+}
+
+.slide-compact-title .slide-heading h1 {
+  font-size: clamp(30px, 3vw, 46px);
+  line-height: 1.04;
+  max-width: none;
+}
+
 .slide-content {
   align-self: stretch;
   min-height: 0;
@@ -1602,6 +1612,11 @@ kbd {
   padding: clamp(20px, 2.5vw, 34px);
 }
 
+.chunk-lab {
+  gap: clamp(9px, 1.35vh, 14px);
+  padding: clamp(14px, 2vh, 22px);
+}
+
 .document-preview {
   align-items: stretch;
   display: grid;
@@ -1829,6 +1844,16 @@ kbd {
   gap: 9px;
 }
 
+.chunk-controls-bar {
+  justify-content: space-between;
+}
+
+.chunk-control-actions {
+  align-items: center;
+  display: flex;
+  gap: 9px;
+}
+
 .overlap-toggle {
   background: white;
   border: 1px solid var(--line);
@@ -1852,7 +1877,7 @@ kbd {
   grid-template-columns: repeat(3, 1fr);
 }
 
-.chunk-output.structure {
+.chunk-output.strategy-structure {
   grid-template-columns: 1.65fr 1fr;
 }
 
@@ -1861,8 +1886,8 @@ kbd {
   border: 1px solid var(--line);
   border-radius: 12px;
   color: var(--ink);
-  min-height: 104px;
-  padding: 12px 14px;
+  min-height: clamp(76px, 10.5vh, 96px);
+  padding: 10px 12px;
   transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
 
@@ -2892,7 +2917,7 @@ kbd {
 
   .doc-columns,
   .chunk-output,
-  .chunk-output.structure {
+  .chunk-output.strategy-structure {
     grid-template-columns: 1fr;
   }
 
